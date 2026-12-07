@@ -1,6 +1,6 @@
 # AI Resource Library
 
-321 links for building and designing with AI coding agents: component registries, design galleries, animation and 3D libraries, agent skills and tools. Each one is tagged by what you do with it, so an agent can pick from the list instead of guessing.
+322 links for building and designing with AI coding agents: component registries, design galleries, animation and 3D libraries, agent skills and tools. Each one is tagged by what you do with it, so an agent can pick from the list instead of guessing.
 
 This file is generated from [`library.csv`](skills/resource-library/library.csv). Edit the CSV, not this page.
 
@@ -32,7 +32,7 @@ Pricing is what the site said on the day the link was added; check before you re
 - [Design Inspiration](#design-inspiration) (35)
 - [3D, Animation & Shaders](#3d-animation--shaders) (20)
 - [Agent Skills](#agent-skills) (52)
-- [AI & Dev Tools](#ai--dev-tools) (125)
+- [AI & Dev Tools](#ai--dev-tools) (126)
 - [GitHub Repos](#github-repos) (33)
 - [Learning & Articles](#learning--articles) (14)
 - [Showcases & Portfolios](#showcases--portfolios) (12)
@@ -204,6 +204,7 @@ Pricing is what the site said on the day the link was added; check before you re
 | [AuraFlow v0.3](https://huggingface.co/fal/AuraFlow-v0.3) | fal's fully open flow-based text-to-image model, fine-tuned for aesthetics and aspect ratios up to 1536 px | `tool` | open-source | Apache 2.0 weights. |
 | [AuraSR](https://github.com/fal-ai/aura-sr) | fal's GAN-based super-resolution model for real-world images (a GigaGAN variant) | `tool` | free | CC BY-SA 4.0 (share-alike). Last code push 2024-11 |
 | [BiRefNet](https://huggingface.co/ZhengPeng7/BiRefNet) | Bilateral reference model for high-resolution dichotomous image segmentation, widely used for background removal | `tool` | open-source | MIT weights |
+| [Bonsai Image WebGPU](https://huggingface.co/spaces/webml-community/bonsai-image-webgpu) | Hugging Face Space that generates images from text inside the browser on WebGPU ("State-of-the-art image generation, in your browser"), with no server doing the generation. It runs Prism ML's Bonsai Image 4B, a FLUX.2 Klein 4B diffusion transformer squeezed to ternary (1.58-bit) or binary (1-bit) weights with a 4-bit Qwen3-4B text encoder, and you can switch between the two. Its script is a custom WebGPU runtime with hand-written compute shaders rather than Transformers.js or ONNX Runtime; it reads the weights straight from the models' safetensors files and keeps them in browser storage between visits | `tool` | free | Free, no account. Both models are Apache 2.0 (prism-ml/bonsai-image-ternary-4B-mlx-2bit, 3.9 GB, and prism-ml/bonsai-image-binary-4B-mlx-1bit, 3.4 GB); the Space states no licence of its own. Expect a first download of roughly 3.4-3.9 GB. Needs a browser with WebGPU and a capable GPU; it uses shader-f16 and subgroups when available. A Hugging Face token field is optional. The share button uploads the image to Hugging Face, but only when you press it. Made by Xenova (Hugging Face); 366 likes, last changed about six months before 2026-12-07. Prism ML's own demo code: github.com/PrismML-Eng/Bonsai-Image-Demo |
 | [chaiNNer](https://github.com/chaiNNer-org/chaiNNer) | Node-based image-processing GUI for chaining tasks; started as an AI upscaling app and now runs general programmatic image pipelines | `tool` | open-source | GPL-3.0. Desktop app |
 | [Claude Code](https://claude.com/product/claude-code) | Anthropic's command-line agentic coding tool | `tool` | paid | Only on paid Claude plans |
 | [CodeFormer](https://github.com/sczhou/CodeFormer) | Blind face restoration with a codebook lookup transformer (NeurIPS 2022) | `tool` | free | S-Lab License 1.0: non-commercial use only |
