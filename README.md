@@ -1,6 +1,6 @@
 # AI Resource Library
 
-322 links for building and designing with AI coding agents: component registries, design galleries, animation and 3D libraries, agent skills and tools. Each one is tagged by what you do with it, so an agent can pick from the list instead of guessing.
+323 links for building and designing with AI coding agents: component registries, design galleries, animation and 3D libraries, agent skills and tools. Each one is tagged by what you do with it, so an agent can pick from the list instead of guessing.
 
 This file is generated from [`library.csv`](skills/resource-library/library.csv). Edit the CSV, not this page.
 
@@ -35,7 +35,7 @@ Pricing is what the site said on the day the link was added; check before you re
 - [AI & Dev Tools](#ai--dev-tools) (126)
 - [GitHub Repos](#github-repos) (33)
 - [Learning & Articles](#learning--articles) (14)
-- [Showcases & Portfolios](#showcases--portfolios) (12)
+- [Showcases & Portfolios](#showcases--portfolios) (13)
 
 ## UI Components
 
@@ -394,6 +394,7 @@ Pricing is what the site said on the day the link was added; check before you re
 | [Shardul Studio](https://shardul.studio/) | Designer/studio portfolio | `reference` | free |  |
 | [Soccar](https://soccar-one.vercel.app/) | Browser car-soccer game demo | `reference` | free |  |
 | [Spider-Verse demo](https://spiderman-spiderverse.vercel.app/) | Fan-made Spider-Verse styled web demo | `reference` | free |  |
+| [Sunwind](https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/) | Relaxed browser cycling game in a single HTML page: ride a bike along a trail through a sunny countryside, Aurelia Valley, with named stretches such as Windmill Rise, Saffron Downs, Cloudfall Meadow and Wildflower Hills. W/S pedal and brake, A/D steer, Space for cruise control (it follows the trail), B rings the bell. Drag to look around, scroll to zoom, C cycles four camera views, V starts a hands-off cinema ride, Tab opens a trail map, H hides the HUD. Shows speed in km/h and distance ridden, has on-screen touch buttons, an Auto graphics setting and inverted-mouse options | `reference` | free | Free, no account; plays in the browser. No source repo, author or licence for the game is shown on the page. It is one self-contained HTML file of about 14.8 MB (2026-12-12): three.js r170 bundled inline (MIT notice kept) with WebGLRenderer, four inline WebP images, no external scripts or fonts. Sound uses the Web Audio API with no audio files embedded. Useful as a reference for a calm, art-directed three.js scene with a HUD, camera modes and an autopilot cinema ride. Too big for most fetch tools (10 MB limits); download it with curl to inspect |
 | [Valley (Meng To)](https://valley.mengto.here.now/) | Demo site by Meng To | `reference` | free |  |
 | [WASM Arcade](https://wasmarcade.com/) | Arcade of WebAssembly browser games | `reference` | free |  |
 | [Wildbrush](https://wildbrush.vercel.app/) | Demo site | `reference` | free |  |
