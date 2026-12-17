@@ -1,6 +1,6 @@
 # AI Resource Library
 
-331 links for building and designing with AI coding agents: component registries, design galleries, animation and 3D libraries, agent skills and tools. Each one is tagged by what you do with it, so an agent can pick from the list instead of guessing.
+332 links for building and designing with AI coding agents: component registries, design galleries, animation and 3D libraries, agent skills and tools. Each one is tagged by what you do with it, so an agent can pick from the list instead of guessing.
 
 This file is generated from [`library.csv`](skills/resource-library/library.csv). Edit the CSV, not this page.
 
@@ -33,7 +33,7 @@ Pricing is what the site said on the day the link was added; check before you re
 - [3D, Animation & Shaders](#3d-animation--shaders) (20)
 - [Agent Skills](#agent-skills) (52)
 - [AI & Dev Tools](#ai--dev-tools) (134)
-- [GitHub Repos](#github-repos) (33)
+- [GitHub Repos](#github-repos) (34)
 - [Learning & Articles](#learning--articles) (14)
 - [Showcases & Portfolios](#showcases--portfolios) (13)
 
@@ -345,6 +345,7 @@ Pricing is what the site said on the day the link was added; check before you re
 | [bide](https://github.com/ChetasLua/bide) | A 2 min 32 s music film in one HTML file: Danny Boy sung by a voice written in plain Python and drawn by hand in code. The voice is a simulated vocal tract (glottis, throat, mouth, nose and lips moved by jaw, tongue, lips and velum); a performance layer adds glides, breaths, late per-word vibrato and rubato; the band (plucked harp, bowed strings, low whistle, far pipes) is modelled too, mixed in a stone-room reverb and encoded with its own FLAC encoder. The film is a WebGL2 engine that repaints every frame as pastel, pencil and graphite on toothy paper at 12 drawings a second, with poseable drawings of a mother and son, glens, weather and a cottage, in 19 shots timed to the sung words with handwritten lyrics. No text-to-speech, samples, recordings, ML models, fonts, images or CDN; the page makes no network request | `reference` | open-source | MIT (repo LICENSE). Python 3.13 standard library only and plain JavaScript; ./make.sh renders the voice, band and mix and writes dist/bide.html, every random choice seeded; each stage also runs on its own (music/perform.py, voice/sing.py, band/render.py, mix/mix.py, mix/flac.py, tools/build.py). film/dev.html opens the film without sound; tools/shot.mjs and tools/record.mjs (Node, Chrome, macOS) capture stills and video. Worth reading for the code, not as a library: voice/ (tube model, gestures, glottis), band/, mix/flac.py and film/engine.js (the paper and pencil repaint). Made with Claude Opus 5.5 and subagents per its README. Very new (first pushed 2026-11-24, a handful of stars) |
 | [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) | MCP server that lets an agent launch the Godot editor, run projects and capture debug output | `tool` | open-source | MIT, 6.5k stars |
 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | Open-source AI coworkers that each get their own computer (browser, files, tools); works with any AG-UI agent | `reference` | open-source | MIT licence |
+| [earthtojake/swingverse](https://github.com/earthtojake/swingverse) | Open-world third-person rope-swinging browser game: a painterly city at dusk generated in code, with hand-written GLSL brush and ink shaders, swing/climb/parkour physics and synthesized audio | `reference` | open-source | MIT licence; the character model is not included (built from Renderpeople's free models under their terms); live at swingverse.app |
 | [Ecosyste.ms Awesome](https://awesome.ecosyste.ms/) | Open API service indexing curated "awesome" lists of open-source software, browsable by list and topic | `reference` | open-source | Code AGPL-3, data CC BY-SA 4.0; no paid tier, funded by sponsors |
 | [google/ax](https://github.com/google/ax) | Google's open agentic orchestration runtime | `library` | open-source | Apache-2.0 licence |
 | [guanmo-ai/awesome-ai-motion](https://github.com/guanmo-ai/awesome-ai-motion) | Catalogue of 32 AI motion/video cases with authors, source posts and prompts | `reference` | open-source |  |
